@@ -1,16 +1,17 @@
-## Interface: 16001, 120105
+## Interface: 120107, 16001
 ## Title: OnUseGear
-## Version: v0.1.9
+## Version: @project-version@
 ## Notes: An add-on for equipped gear with on-use effects
 ## Author: ktkr3d
 ## IconTexture: Interface\Icons\Achievement_Reputation_Kirintor
 ## Category: Action Bars
 ## SavedVariables: OnUseGearDB
 
-libs\LibStub\LibStub.lua
-libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
-libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
-libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
 
 MinimapButton.lua
 Core.lua
+
